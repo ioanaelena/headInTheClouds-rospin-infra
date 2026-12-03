@@ -1,0 +1,21 @@
+ROSPIN Space Talks - Cloud Automation and Deployment Workshop - Submission
+
+Team name:    <write your team name>
+Team code:    h03
+Members:
+  - <Ioana Ursu, ioanaelena>
+  - <Cezar Borza, CezarBorza>
+
+Apps repository:   https://github.com/ioanaelena/headInTheClouds-rospin-apps
+Infra repository:  https://github.com/ioanaelena/headInTheClouds-rospin-infra
+
+Live frontend:     https://rospin-ui-h03-dev-36ac.gentlesmoke-9fa05f5d.austriaeast.azurecontainerapps.io
+Live backend:      https://rospin-api-h03-dev-36ac.gentlesmoke-9fa05f5d.austriaeast.azurecontainerapps.io/docs
+
+Green runs:
+  terraform:  https://github.com/ioanaelena/headInTheClouds-rospin-infra/actions/runs/47186829606
+  backend:    https://github.com/ioanaelena/headInTheClouds-rospin-apps/actions/runs/47189677626
+  frontend:   https://github.com/ioanaelena/headInTheClouds-rospin-apps/actions/runs/47185679997
+
+What did your AI agent change? (one sentence)
+  Claude Code added a Cluj-Napoca urban region (cluj-napoca-city) to backend/app/regions.py and generated its sample NDVI data; all 15 backend tests pass.
